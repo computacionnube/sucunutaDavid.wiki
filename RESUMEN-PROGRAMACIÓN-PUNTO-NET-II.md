@@ -17,10 +17,12 @@ Un cuadro de diálogo en Visual Basic resulta ser una ventana con la que el usua
 -BASE DE DATOS 2
 Es un conjunto de datos relacionados entre si ya que nos representa algún aspecto del mundo real.
 Es un conjunto de datos pertenecientes a un mismo contexto y almacenados sistemáticamente para su posterior uso.
-Una base de datos se puede generar: *Manualmente, * Mecánicamente.
+Una base de datos se puede generar:
+ *Manualmente.
+ *Mecánicamente.
 
 -DATABASE MANAGEMENT SYSTEM(DBMS)
-Es un software especializado en gestiòn de base de datos.
+Es un software especializado en gestión de base de datos.
 
 -ESQUEMA DE UNA BASE DE DATOS
 Describe la estructura de una base de datos, define sus tablas, campos y las relaciones entre cada campo y cada tabla ademas es estable.
