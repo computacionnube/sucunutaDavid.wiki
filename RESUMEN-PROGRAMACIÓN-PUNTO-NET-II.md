@@ -11,6 +11,7 @@ Un cuadro de diálogo en Visual Basic resulta ser una ventana con la que el usua
     * Recopilan información de los usuarios.
     
   TIPOS;
+
      - Modales
      - No Modales
 
@@ -49,6 +50,7 @@ Es un tipo de abstracción de los datos con que se obtiene esta representación 
     finales, ocultan algunos detalles de como se almacenan los datos.  
 
 -MODELOS DE REPRESENTACIÓN
+
 *Jerárquico
 *De Red
 *Relacional
