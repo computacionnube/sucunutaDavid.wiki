@@ -2,8 +2,7 @@ sucunutaDavid wiki!
                                      PROGRAMACIÓN PUNTO NET II
 
 -DATAGRIDVIEW
-
-Es una solución que nos permite una solución completa para mostrar datos tabulares con formularios de windows ya que nos proporciona muchas propiedades, métodos y eventos para personalizar su apariencia y comportamiento.
+Nos permite una solución completa para mostrar datos tabulares con formularios de windows ya que nos proporciona muchas propiedades, métodos y eventos para personalizar su apariencia y comportamiento.
 
 -CUADROS DE DIALOGO
 Un cuadro de diálogo en Visual Basic resulta ser una ventana con la que el usuario puede interactuar, está ventana a diferencia de los formularios sirve en específico para realizar una acción determinada como por ejemplo dar una advertencia al usuario, permitir que el usuario ingrese un dato o incluso permitir que el usuario abra, busqué, guarde realice cualquier otra acción que se estipule en el código base.
