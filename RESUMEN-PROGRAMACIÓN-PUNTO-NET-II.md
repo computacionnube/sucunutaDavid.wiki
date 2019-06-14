@@ -38,8 +38,11 @@ Es un conjunto de programas que permite a los usuarios crear y mantener un BD.
 -MODELO DE DATOS
 Es un tipo de abstracción de los datos con que se obtiene esta representación conceptual.
  son; 
+
      / objetos
+
      / propiedades
+
      / interrelaciones
 
 -CATEGORÍAS DE LOS MODELOS DE DATOS
@@ -52,7 +55,9 @@ Es un tipo de abstracción de los datos con que se obtiene esta representación 
 -MODELOS DE REPRESENTACIÓN
 
 *Jerárquico
+
 *De Red
+
 *Relacional
 
 -DDL
